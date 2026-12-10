@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.16.1@f1f5de594dc76faf8784e02d3dc4716c91c6f6ac">
+<files psalm-version="7.35.0@954ee7f567208a99def6c6ee38b324fa7980cb51">
   <file src="src/RetryStrategyBuilder.php">
+    <DocblockTypeContradiction>
+      <code><![CDATA[false === \is_array($exceptionClasses)]]></code>
+    </DocblockTypeContradiction>
     <MismatchingDocblockReturnType>
       <code><![CDATA[array|string]]></code>
     </MismatchingDocblockReturnType>
@@ -38,10 +41,16 @@
     </MissingOverrideAttribute>
   </file>
   <file src="src/Strategy/ExponentialStrategy.php">
+    <InvalidOperand>
+      <code><![CDATA[$this->getExponentialBase() ** $this->getAttempts() * $this->getIncrementBy()]]></code>
+    </InvalidOperand>
     <MissingOverrideAttribute>
       <code><![CDATA[public function retryOn(): \DateTime|false]]></code>
       <code><![CDATA[public function waitFor(): int]]></code>
     </MissingOverrideAttribute>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$incrementBy]]></code>
+    </PossiblyInvalidArgument>
   </file>
   <file src="src/Strategy/LinearStrategy.php">
     <MissingOverrideAttribute>
@@ -59,11 +68,6 @@
     <PossiblyNullArgument>
       <code><![CDATA[$timeUnit]]></code>
     </PossiblyNullArgument>
-  </file>
-  <file src="src/ThenWhen.php">
-    <UnusedConstructor>
-      <code><![CDATA[__construct]]></code>
-    </UnusedConstructor>
   </file>
   <file src="src/TryAgain.php">
     <MissingReturnType>

@@ -21,9 +21,7 @@ final class ThenWhen
     /**
      * This class cannot be instantiated.
      */
-    private function __construct()
-    {
-    }
+    private function __construct() {}
 
     public static function createRetryStrategy(): TryAgain
     {
